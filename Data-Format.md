@@ -1,4 +1,4 @@
-#Data Format
+Data Format
 
 <type/id/a/b/c>
 
